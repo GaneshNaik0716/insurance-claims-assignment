@@ -1,0 +1,36 @@
+# Autonomous Insurance Claims Processing Agent
+
+## Overview
+
+This project extracts fields from FNOL insurance PDFs, validates missing fields, and routes claims based on business rules.
+
+## Features
+
+* PDF text extraction
+* Field extraction
+* Missing field validation
+* Claim routing
+* Structured JSON output
+
+## Technologies
+
+* Python
+* pdfplumber
+* regex
+
+## Run
+
+Install dependency:
+
+```bash id="n4v8qp"
+pip install pdfplumber
+```
+
+Run:
+
+```bash id="u7m2rk"
+python app.py
+```
+
+Note: Rename the PDF file you want to test as `sample.pdf` before running the application.
+
